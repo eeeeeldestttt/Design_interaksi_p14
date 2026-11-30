@@ -1,0 +1,307 @@
+/* R-39: Kursor pointer untuk kontrol interaktif */
+a[href], button, select, label[for], input[type="checkbox"], input[type="radio"], input[type="submit"], input[type="reset"] {
+    cursor: pointer;
+}
+
+*:focus-visible {
+    outline: 3px solid #C8321E;
+    outline-offset: 2px;
+}
+
+/* Pengaturan Dasar Halaman (Swiss Editorial High-Contrast) */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F7F6F2;
+    color: #111111;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #EFECE6;
+    padding: 28px 20px;
+    border-bottom: 3px solid #111111;
+}
+
+.header-inner {
+    max-width: 980px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+header h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    margin: 0;
+    font-size: 30px;
+    letter-spacing: -0.5px;
+    color: #111111;
+}
+
+header .subtitle {
+    margin: 0;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #C8321E;
+}
+
+/* Container Utama */
+.container {
+    max-width: 980px;
+    margin: 28px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+}
+
+/* Navigasi Tombol Link Visual 3D (Sesuai Modul 3 Bab IX hal. 25-27) */
+.leftlinks {
+    border: 2px solid #111111;
+    padding: 10px;
+    background-color: #EFECE6;
+    width: 210px;
+    flex-shrink: 0;
+}
+
+.leftlinks-title {
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #4A4945;
+    padding: 4px 6px 8px;
+    border-bottom: 1px solid #111111;
+    margin-bottom: 8px;
+}
+
+.leftlinks a {
+    display: block;
+    margin: 6px 0;
+    border-top: 2px solid #4A4945;
+    border-left: 2px solid #4A4945;
+    border-right: 2px solid #111111;
+    border-bottom: 2px solid #111111;
+    padding: 10px 12px;
+    text-align: left;
+    background-color: #111111;
+    color: #F7F6F2;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+.leftlinks a:link,
+.leftlinks a:visited {
+    color: #F7F6F2;
+}
+
+.leftlinks a:hover,
+.leftlinks a.active {
+    border-top: 2px solid #111111;
+    border-left: 2px solid #111111;
+    border-bottom: 2px solid #9E2414;
+    border-right: 2px solid #9E2414;
+    padding: 11px 11px 9px 13px;
+    background-color: #C8321E;
+    color: #FFFFFF;
+}
+
+/* Konten Utama */
+.content {
+    flex: 1;
+    background-color: #FFFFFF;
+    padding: 28px;
+    border: 2px solid #111111;
+    min-width: 0;
+}
+
+.section-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #C8321E;
+    margin-bottom: 6px;
+}
+
+.content h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    margin: 0 0 16px;
+    font-size: 26px;
+    color: #111111;
+    border-bottom: 2px solid #111111;
+    padding-bottom: 10px;
+}
+
+.content h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    margin: 26px 0 12px;
+    font-size: 20px;
+    color: #111111;
+}
+
+/* Pengaturan Tabel dengan CSS (Sesuai Modul 3 Bab VIII) */
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    color: #F7F6F2;
+    background-color: #111111;
+    border: 1px solid #111111;
+    padding: 11px 12px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-align: left;
+}
+
+td {
+    color: #111111;
+    background-color: #FFFFFF;
+    border: 1px solid #111111;
+    padding: 11px 12px;
+    font-size: 14px;
+}
+
+tr:nth-child(even) td {
+    background-color: #F7F6F2;
+}
+
+tr:hover td {
+    background-color: #EFECE6;
+}
+
+/* List Terstruktur */
+ul.editorial-list {
+    padding-left: 20px;
+    margin: 10px 0;
+}
+
+ul.editorial-list li {
+    margin-bottom: 10px;
+    color: #111111;
+}
+
+/* Pengaturan Form (Gabungan Modul 2 & Modul 3) */
+fieldset {
+    border: 2px solid #111111;
+    padding: 18px;
+    background-color: #F7F6F2;
+}
+
+legend {
+    background-color: #111111;
+    color: #F7F6F2;
+    font-weight: bold;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 5px 12px;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 13px;
+    color: #111111;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 2px solid #111111;
+    background-color: #FFFFFF;
+    color: #111111;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.inline-options label {
+    display: inline-block;
+    font-weight: normal;
+    margin-right: 16px;
+    margin-bottom: 4px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    padding: 11px 18px;
+    border: 2px solid #111111;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-right: 8px;
+    min-height: 44px;
+}
+
+input[type="submit"] {
+    background-color: #C8321E;
+    color: #FFFFFF;
+    border-color: #111111;
+}
+
+input[type="submit"]:hover {
+    background-color: #9E2414;
+}
+
+input[type="reset"] {
+    background-color: #FFFFFF;
+    color: #111111;
+}
+
+input[type="reset"]:hover {
+    background-color: #111111;
+    color: #F7F6F2;
+}
+
+/* Footer */
+footer {
+    max-width: 980px;
+    margin: 30px auto 40px;
+    padding: 16px 20px;
+    border-top: 2px solid #111111;
+    font-size: 13px;
+    color: #4A4945;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Responsif Mobile */
+@media (max-width: 720px) {
+    .container {
+        flex-direction: column;
+    }
+    .leftlinks {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

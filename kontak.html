@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Pribadi — Informasi Tambahan</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-inner">
+            <h1>ANDREW PURWO SANTOSO</h1>
+            <p class="subtitle">Pemrograman Web Dasar | Modul 3 CSS</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <nav class="leftlinks" aria-label="Menu Utama">
+            <div class="leftlinks-title">Navigasi Halaman</div>
+            <a href="index.html">01. HOME</a>
+            <a href="pendidikan.html">02. PENDIDIKAN</a>
+            <a href="jadwal.html">03. JADWAL KULIAH</a>
+            <a href="aktivitas.html">04. AKTIVITAS</a>
+            <a href="kontak.html" class="active">05. INFO TAMBAHAN</a>
+        </nav>
+
+        <main class="content">
+            <span class="section-tag">Menu 05 / Nilai Tambah</span>
+            <h2>Keahlian Teknis &amp; Buku Tamu</h2>
+
+            <h3>Keahlian &amp; Repositori</h3>
+            <ul class="editorial-list">
+                <li><strong>Pengembangan Web:</strong> HTML5, CSS3, Python (Flask), TypeScript, dan React.</li>
+                <li><strong>Perangkat &amp; Desain:</strong> Git, GitHub (<code>github.com/eeeeeldestttt</code>), Figma, dan Visual Studio Code.</li>
+            </ul>
+
+            <h3>Form Buku Tamu / Kontak Dosen &amp; Mahasiswa</h3>
+            <form action="#" method="post" onsubmit="alert('Terima kasih, pesan Anda telah dicatat!'); return false;">
+                <fieldset>
+                    <legend>Formulir Pesan</legend>
+
+                    <div class="form-group">
+                        <label for="nama">Nama Pengunjung:</label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Alamat Surel (Email):</label>
+                        <input type="email" id="email" name="email" placeholder="nama@kampus.ac.id" required>
+                    </div>
+
+                    <div class="form-group inline-options">
+                        <label>Status Pengunjung:</label>
+                        <input type="radio" id="dosen" name="status" value="Dosen" checked>
+                        <label for="dosen">Dosen</label>
+                        <input type="radio" id="mhs" name="status" value="Mahasiswa">
+                        <label for="mhs">Mahasiswa</label>
+                        <input type="radio" id="umum" name="status" value="Umum">
+                        <label for="umum">Umum</label>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topik">Keperluan / Topik:</label>
+                        <select id="topik" name="topik">
+                            <option value="evaluasi">Evaluasi Tugas Pemrograman Web</option>
+                            <option value="kolaborasi">Kolaborasi Proyek Perangkat Lunak</option>
+                            <option value="lainnya">Diskusi Umum</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group inline-options">
+                        <label>Bidang yang Diminati (Boleh pilih lebih dari satu):</label>
+                        <input type="checkbox" id="web" name="minat" value="Web Dev">
+                        <label for="web">Web Development</label>
+                        <input type="checkbox" id="uiux" name="minat" value="UI/UX">
+                        <label for="uiux">UI/UX Design</label>
+                        <input type="checkbox" id="linux" name="minat" value="Linux">
+                        <label for="linux">Sistem Operasi Linux</label>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pesan">Catatan / Umpan Balik:</label>
+                        <textarea id="pesan" name="pesan" rows="4" placeholder="Tuliskan catatan evaluasi atau pesan Anda di sini..." required></textarea>
+                    </div>
+
+                    <input type="submit" name="submit" value="Kirim Pesan">
+                    <input type="reset" name="reset" value="Kosongkan Form">
+                </fieldset>
+            </form>
+        </main>
+    </div>
+
+    <footer>
+        <span><strong>Andrew Purwo Santoso</strong> (362658302088)</span>
+        <span>D4 TRPL Politeknik Negeri Banyuwangi</span>
+    </footer>
+
+</body>
+</html>
